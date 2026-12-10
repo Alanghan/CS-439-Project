@@ -20,7 +20,7 @@ The logarithmic transformation helps handle the large differences in wildfire si
 
 ## Repository Contents
 
-- **`Wildfire_Final_Reproducibility.ipynb`**: Jupyter notebook containing the complete data cleaning, preprocessing, exploratory analysis, model training, evaluation, and feature importance workflow.
+- **`Wildfire_Final_Reproducibility.ipynb`**: Jupyter notebook containing the complete data cleaning, preprocessing, exploratory analysis, model training, evaluation, and feature importance workflow.To reproduce the results, upload the notebook and all five required CSV files to Jupyter CodeBench, then execute the notebook cells in order. The notebook may take approximately 5 minutes to run, depending on the computing environment.
 - **`README.md`**: Project description and instructions for downloading the dataset and reproducing the analysis.
 - **`requirements.txt`**: List of Python libraries required to run the project.
 
