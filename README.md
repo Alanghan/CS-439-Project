@@ -62,6 +62,8 @@ For a more detailed explanation of the dataset variables and what the individual
 [FPA FOD-Attributes Supplementary Information (PDF)](https://essd.copernicus.org/articles/16/3045/2024/essd-16-3045-2024-supplement.pdf)
 
 This document provides additional information about the dataset attributes and their definitions.
+
+
 Software Requirements
 
 The project uses Python and the following libraries:
