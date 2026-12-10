@@ -1,3 +1,40 @@
+Predicting Wildfire Size Using Weather, Environmental, and Geographic Factors
+
+Project Overview
+
+This project uses historical wildfire data from the contiguous United States to predict wildfire size using weather, environmental, and geographic factors.
+
+The project uses five years of wildfire records (2016–2020) from the FPA FOD-Attributes Version 1.0 dataset.
+
+The main objective is to develop a machine learning model that predicts wildfire size based on available information about each fire and its surrounding environment.
+
+The project uses a HistGradientBoostingRegressor model and compares its performance against simpler mean and median baseline models.
+
+The target variable is:
+
+LOG_FIRE_SIZE = log(1 + FIRE_SIZE)
+
+The logarithmic transformation helps handle the large differences in wildfire sizes.
+Repository Contents
+
+Wildfire_Final_Reproducibility.ipynb: Jupyter notebook containing the complete data cleaning, preprocessing, exploratory analysis, model training, evaluation, and feature importance workflow.
+
+README.md: Project description and instructions for downloading the dataset and reproducing the analysis.
+
+requirements.txt: List of Python libraries required to run the project.
+
+The five annual CSV files are hosted separately on Google Drive because of their large file sizes.
+
+Repository Contents
+
+Wildfire_Final_Reproducibility.ipynb: Jupyter notebook containing the complete data cleaning, preprocessing, exploratory analysis, model training, evaluation, and feature importance workflow.
+
+README.md: Project description and instructions for downloading the dataset and reproducing the analysis.
+
+requirements.txt: List of Python libraries required to run the project.
+
+The five annual CSV files are hosted separately on Google Drive because of their large file sizes.
+
 # Dataset Instructions
 
 ## Dataset Source
@@ -34,6 +71,23 @@ For a more detailed explanation of the dataset variables and what the individual
 [FPA FOD-Attributes Supplementary Information (PDF)](https://essd.copernicus.org/articles/16/3045/2024/essd-16-3045-2024-supplement.pdf)
 
 This document provides additional information about the dataset attributes and their definitions.
+Software Requirements
+
+The project uses Python and the following libraries:
+
+pandas
+
+numpy
+
+matplotlib
+
+scikit-learn
+
+Jupyter Notebook or Jupyter CodeBench is needed to execute the notebook.
+
+To install the required Python libraries, run the following command in a notebook cell:
+
+%pip install pandas numpy matplotlib scikit-learn
 
 ## Google Drive Security Notice
 
