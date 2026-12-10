@@ -102,6 +102,23 @@ The files were scanned using antivirus software, and no threats were detected. H
 
 5)Open Wildfire_Final_Reproducibility.ipynb and execute the notebook cells in order.
 
+## Reproducibility
+
+The Jupyter notebook, `Wildfire_Final_Reproducibility.ipynb`, contains the complete analysis workflow:
+
+1. Loading and combining the five annual CSV files.
+2. Cleaning the data and selecting predictors.
+3. Creating the `LOG_FIRE_SIZE` target variable.
+4. Splitting the data chronologically into training, validation, and test sets.
+5. Calculating imputation medians using training data only.
+6. Tuning the HistGradientBoosting model using 2019 validation data.
+7. Refitting the selected model using 2016–2019 data.
+8. Evaluating model performance on the 2020 test data.
+9. Comparing the model against mean and median baselines.
+10. Analyzing prediction errors and permutation feature importance.
+
+To reproduce the results, download all five CSV files from the Google Drive link above, upload them into the same Jupyter working directory as the notebook, install the required dependencies, and execute the notebook cells in order.
+
 ## Dataset Acknowledgment
 
 **Dataset:** FPA FOD-Attributes Version 1.0  
