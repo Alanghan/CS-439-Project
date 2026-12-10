@@ -45,10 +45,15 @@ The files were scanned using antivirus software, and no threats were detected. H
 
 ## Instructions for Using the Dataset
 
-1. Open the Google Drive link or download the original dataset from Zenodo.
-2. Download all five required annual CSV files.
-3. Place the files in the `data/` directory expected by the notebook.
-4. Follow the main project README instructions to install dependencies and run the notebook.
+1)Download all five required CSV files using the Google Drive link provided above.
+
+2)Open the Jupyter environment where the project notebook will be executed.
+
+3)Upload all five CSV files into the notebook's current working directory.
+
+4)Make sure the CSV files are accessible from the notebook before running the code.
+
+5)Open Wildfire_Final_Reproducibility.ipynb and execute the notebook cells in order.
 
 ## Dataset Acknowledgment
 
