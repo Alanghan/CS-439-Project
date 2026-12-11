@@ -38,6 +38,15 @@ The original CSV files are hosted on Google Drive because of their large file si
 
 [Download the wildfire datasets from Google Drive](https://drive.google.com/drive/folders/1zt1txYihX1nGxta_l2XfbcKszjL-qc0u?usp=drive_link)
 
+## Google Drive Security Notice
+
+Because the dataset files are large, Google Drive may display a warning stating that it cannot scan the files for viruses before downloading.
+
+This warning is related to Google's file-scanning limitations for large files and does not necessarily indicate that the files contain malware.
+
+The files were scanned using antivirus software, and no threats were detected. However, users should follow their own institution's security practices when downloading external files.
+
+
 ### Alternative Download Source
 
 The original dataset can also be downloaded directly from Zenodo:
@@ -82,13 +91,6 @@ To install the required Python libraries, run the following command in a noteboo
 
 %pip install pandas numpy matplotlib scikit-learn
 
-## Google Drive Security Notice
-
-Because the dataset files are large, Google Drive may display a warning stating that it cannot scan the files for viruses before downloading.
-
-This warning is related to Google's file-scanning limitations for large files and does not necessarily indicate that the files contain malware.
-
-The files were scanned using antivirus software, and no threats were detected. However, users should follow their own institution's security practices when downloading external files.
 
 ## Instructions for Using the Dataset
 
