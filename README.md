@@ -44,7 +44,7 @@ Because the dataset files are large, Google Drive may display a warning stating 
 
 This warning is related to Google's file-scanning limitations for large files and does not necessarily indicate that the files contain malware.
 
-The files were scanned using antivirus software, and no threats were detected. However, users should follow their own institution's security practices when downloading external files.
+The files were scanned using antivirus software, and no threats were detected. However, users should follow their own institution's security practices when downloading the datasets.
 
 
 ### Alternative Download Source
